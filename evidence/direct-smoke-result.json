@@ -1,0 +1,10 @@
+{
+  "command": "GENVM_VERSION=v0.6.0-rc19 .venv/bin/python -m pytest tests/direct_smoke.py -q",
+  "genlayer_test": "0.30.2",
+  "exitCode": 1,
+  "result": "FAILED before contract construction",
+  "sourceSha256": "9867fab511140b5529e75b1df013a9c944f44557de5a44d3ff3b3dc173e1e5e0",
+  "log": "evidence/direct-smoke.log",
+  "exception": "genlayer.py.calldata.DecodingError: unexpected end of memory",
+  "notes": "Separate optional official loader test; not counted in the default passing suite."
+}

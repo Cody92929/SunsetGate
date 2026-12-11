@@ -1,0 +1,40 @@
+{
+  "warning": "Real local Git commits, UNPUBLISHED; public fetch intentionally fails. Not remote readiness proof.",
+  "commits": {
+    "base": "0543d73a8301345f58c12e29478f9383deeedde3",
+    "a": "c1bb2570a45fb6cc5fe4deda11f60aec27dc6e75",
+    "blocked": "5d534c01545b9703950e21da3d7becfbd556c73e",
+    "docs": "ab985063ceb3c5cad1cfea7890d2816b1e3481d9",
+    "fixed": "e6343f2ebdecfcd666baf554c8da6384b98d0cfc"
+  },
+  "releases": {
+    "a": {
+      "version": "1.0.0",
+      "commit": "c1bb2570a45fb6cc5fe4deda11f60aec27dc6e75",
+      "hashes": {
+        "client.py": "7fe457a997e6dab303c9a65b1370bf2c904546e2ddd41772f533b5969da81e38"
+      }
+    },
+    "blocked": {
+      "version": "1.0.0",
+      "commit": "5d534c01545b9703950e21da3d7becfbd556c73e",
+      "hashes": {
+        "client.py": "fed3f3eedbec21f1ed751f180fbdc80896d9fa3db59c988be27802d3c8eccd32"
+      }
+    },
+    "docs": {
+      "version": "1.0.1-docs",
+      "commit": "ab985063ceb3c5cad1cfea7890d2816b1e3481d9",
+      "hashes": {
+        "client.py": "bfdad82e71d17559dc14d085d602a89f7c78771d03981a037ecc4e237f6f7537"
+      }
+    },
+    "fixed": {
+      "version": "2.0.0",
+      "commit": "e6343f2ebdecfcd666baf554c8da6384b98d0cfc",
+      "hashes": {
+        "client.py": "ca2219d280d0bec13a31aba0b13536a6b2f6a91c1549b5a8566e19c32e737937"
+      }
+    }
+  }
+}

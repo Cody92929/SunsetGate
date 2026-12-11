@@ -1,0 +1,30 @@
+[
+  {
+    "label": "Unauthorized policy publish",
+    "hash": "0x65539219219a3d066101322c9c7f446d38ea8e1a205b0513075d739a5789249a",
+    "expected": "FINALIZED / FINISHED_WITH_ERROR and unchanged contract state",
+    "actual": "FINALIZED/FINISHED_WITH_ERROR",
+    "stateUnchanged": true
+  },
+  {
+    "label": "Unauthorized SDK submission",
+    "hash": "0x34722e14326948859270fc9b84008d9ba7dec047c8e809d4840216cc68bfec0f",
+    "expected": "FINALIZED / FINISHED_WITH_ERROR and unchanged contract state",
+    "actual": "FINALIZED/FINISHED_WITH_ERROR",
+    "stateUnchanged": true
+  },
+  {
+    "label": "Locked policy edit",
+    "hash": "0x1a25cf67aa3bac46055154ab222cb7804ee32ee199cb403a18d5c687f7710ccc",
+    "expected": "FINALIZED / FINISHED_WITH_ERROR and unchanged contract state",
+    "actual": "FINALIZED/FINISHED_WITH_ERROR",
+    "stateUnchanged": true
+  },
+  {
+    "label": "Repeated release evaluation",
+    "hash": "0xfa0654f0bbaf2a1d58c9b35f9581a5e80452e9b1c6aa7ce9f153732c133a3889",
+    "expected": "FINALIZED / FINISHED_WITH_ERROR and unchanged contract state",
+    "actual": "FINALIZED/FINISHED_WITH_ERROR",
+    "stateUnchanged": true
+  }
+]

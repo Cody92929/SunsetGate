@@ -1,0 +1,41 @@
+{
+  "revisions": [
+    {
+      "revision": 1,
+      "policyDigest": "3616a3e4df7f47d152289f7eb1e47eafe7fe26815043380c0a07a72d662af024",
+      "locked": true,
+      "gate": "CLEARED",
+      "ready": 2,
+      "required": 2
+    },
+    {
+      "revision": 2,
+      "policyDigest": "3616a3e4df7f47d152289f7eb1e47eafe7fe26815043380c0a07a72d662af024",
+      "locked": true,
+      "gate": "BLOCKED",
+      "ready": 0,
+      "required": 2
+    }
+  ],
+  "observedAt": "2026-12-11T09:39:19.986Z",
+  "contract": "0xA72bC3060E2C05B0Dc8d57ab57cDcC1f4B0e3616",
+  "sourceSha256": "9867fab511140b5529e75b1df013a9c944f44557de5a44d3ff3b3dc173e1e5e0",
+  "sourceMatches": true,
+  "snapshot": "LATEST_FINAL",
+  "revision": 2,
+  "gate": "BLOCKED",
+  "ready": 0,
+  "required": 2,
+  "releases": [
+    {
+      "sdk": "a",
+      "version": "1.0.0-hash-test",
+      "commit": "c1bb2570a45fb6cc5fe4deda11f60aec27dc6e75",
+      "verdict": "INSUFFICIENT EVIDENCE",
+      "reason": "SOURCE_UNAVAILABLE_OR_ALTERED"
+    },
+    {
+      "sdk": "b"
+    }
+  ]
+}

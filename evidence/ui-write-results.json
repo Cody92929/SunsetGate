@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "wallet": "Controlled injected test bridge; private key stays in Node. External wallet extension remains unverified.",
+  "revision": 2,
+  "journal": [
+    {
+      "hash": "0x76d8f6a1f5c5167faadac4aeb67651447d11742d972a3e3a45a3f94653f3ca57",
+      "label": "Review Fixture SDK A 1.0.0-hash-test",
+      "state": "finalized",
+      "detail": "FINISHED_WITH_RETURN"
+    },
+    {
+      "hash": "0x6d8399120ddb5f9119983e96735591ddfc954275282122c8f48d75a490600f15",
+      "label": "Submit Fixture SDK A 1.0.0-hash-test",
+      "state": "finalized",
+      "detail": "FINISHED_WITH_RETURN"
+    }
+  ],
+  "actualVerdict": "INSUFFICIENT EVIDENCE",
+  "actualSourceStates": [
+    {
+      "id": "spec",
+      "state": "VERIFIED"
+    },
+    {
+      "id": "guide",
+      "state": "VERIFIED"
+    },
+    {
+      "id": "base:client.py",
+      "state": "VERIFIED"
+    },
+    {
+      "id": "head:client.py",
+      "state": "HASH_MISMATCH"
+    }
+  ],
+  "observedAt": "2026-12-11T09:36:42.133Z"
+}

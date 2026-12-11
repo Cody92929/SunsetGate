@@ -1,0 +1,54 @@
+{
+  "name": "Messages API sunset",
+  "legacy": "/v1/send",
+  "replacement": "/v2/messages",
+  "fixture": true,
+  "spec": {
+    "repo": "sunsetgate-fixtures/unpublished-controlled-fixtures",
+    "commit": "0543d73a8301345f58c12e29478f9383deeedde3",
+    "path": "spec.txt",
+    "sha256": "a79de28b068b41d8ce735553a30dfbd5807d6f7f9be10ea6335631d5985706b8"
+  },
+  "guide": {
+    "repo": "sunsetgate-fixtures/unpublished-controlled-fixtures",
+    "commit": "0543d73a8301345f58c12e29478f9383deeedde3",
+    "path": "guide.txt",
+    "sha256": "6a4226d8de4e4dff68ce421862932db940715bbf9148408a7abfd00e958059cf"
+  },
+  "criteria": [
+    {
+      "id": "request",
+      "text": "The send_message flow must POST caller-provided text as JSON to /v2/messages and return the response id. Preserve caller text and handle request errors."
+    }
+  ],
+  "sdks": [
+    {
+      "id": "a",
+      "name": "Fixture SDK A",
+      "maintainer": "0x0000000000000000000000000000000000000000",
+      "repo": "sunsetgate-fixtures/unpublished-controlled-fixtures",
+      "baseline": "0543d73a8301345f58c12e29478f9383deeedde3",
+      "files": [
+        {
+          "path": "client.py",
+          "flow": "send_message: submit caller text and return response id",
+          "sha256": "bfdad82e71d17559dc14d085d602a89f7c78771d03981a037ecc4e237f6f7537"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "Fixture SDK B",
+      "maintainer": "0x0000000000000000000000000000000000000000",
+      "repo": "sunsetgate-fixtures/unpublished-controlled-fixtures",
+      "baseline": "0543d73a8301345f58c12e29478f9383deeedde3",
+      "files": [
+        {
+          "path": "client.py",
+          "flow": "send_message: submit caller text and return response id",
+          "sha256": "bfdad82e71d17559dc14d085d602a89f7c78771d03981a037ecc4e237f6f7537"
+        }
+      ]
+    }
+  ]
+}

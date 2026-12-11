@@ -1,0 +1,3 @@
+CONTROLLED LOCAL FIXTURE — not a real API provider.
+POST /v2/messages accepts {"text": string} and returns {"id": string, "text": string}.
+POST /v1/send is the retiring legacy endpoint.

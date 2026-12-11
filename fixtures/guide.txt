@@ -1,0 +1,3 @@
+CONTROLLED LOCAL FIXTURE — migration guide.
+For the send_message flow, replace POST /v1/send with POST /v2/messages.
+Send the text field in a JSON request and return the response id. Preserve caller-provided text.

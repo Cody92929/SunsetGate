@@ -1,0 +1,47 @@
+[
+  {
+    "label": "SDK A migrated",
+    "expected": "READY",
+    "actual": "READY",
+    "expectedGate": "BLOCKED",
+    "gate": "BLOCKED",
+    "revision": 1,
+    "passed": true
+  },
+  {
+    "label": "SDK B still legacy",
+    "expected": "BLOCKED",
+    "actual": "BLOCKED",
+    "expectedGate": "BLOCKED",
+    "gate": "BLOCKED",
+    "revision": 1,
+    "passed": true
+  },
+  {
+    "label": "SDK B docs-only",
+    "expected": "INSUFFICIENT EVIDENCE",
+    "actual": "INSUFFICIENT EVIDENCE",
+    "expectedGate": "BLOCKED",
+    "gate": "BLOCKED",
+    "revision": 1,
+    "passed": true
+  },
+  {
+    "label": "SDK B fixed",
+    "expected": "READY",
+    "actual": "READY",
+    "expectedGate": "CLEARED",
+    "gate": "CLEARED",
+    "revision": 1,
+    "passed": true
+  },
+  {
+    "label": "New policy revision resets approvals",
+    "expected": 0,
+    "actual": 0,
+    "expectedGate": "BLOCKED",
+    "gate": "BLOCKED",
+    "revision": 2,
+    "passed": true
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "name": "sunsetgate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc --noEmit && vite build",
+    "test": "python -m unittest discover -s tests -v && node tests/domain.test.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "demo": "node scripts/demo.mjs",
+    "test:ui": "node scripts/test-ui.mjs",
+    "verify:remote": "node scripts/verify.mjs",
+    "use:deployment": "node scripts/configure.mjs",
+    "demo:negative": "node scripts/remote-negative.mjs",
+    "test:remote-permissions": "node scripts/remote-permissions.mjs",
+    "test:direct": ".venv/bin/python -m pytest tests/direct_smoke.py -q",
+    "demo:prepare": "node scripts/prepare-demo.mjs",
+    "demo:fixtures": "node scripts/demo.mjs fixtures/public-demo.json",
+    "test:ui:writes": "node scripts/test-ui-writes.mjs",
+    "report": "python scripts/report.py",
+    "package:source": "python scripts/package-source.py"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "lucide-react": "0.468.0",
+    "viem": "2.38.5"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@vitejs/plugin-react": "5.1.0",
+    "typescript": "5.9.3",
+    "vite": "7.2.2",
+    "@playwright/test": "1.56.1"
+  }
+}

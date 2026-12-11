@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "source": "Live StudioNet finalized contract reads; no RPC mocks",
+  "viewports": [
+    1440,
+    390,
+    360,
+    320,
+    768
+  ],
+  "checks": [
+    "public viewing without wallet",
+    "actual finalized execution error displayed as failed",
+    "historical revision 1 cleared with two actual READY verdicts",
+    "current revision 2 remains blocked",
+    "verified Git proof source links and citations",
+    "all actual historical release verdicts",
+    "policy history",
+    "filters and search",
+    "maintainer dialog",
+    "missing wallet feedback",
+    "no horizontal overflow",
+    "no page errors"
+  ],
+  "rpcMethods": [
+    "gen_call",
+    "eth_getTransactionByHash"
+  ],
+  "observedAt": "2026-12-11T09:40:02.359Z"
+}
